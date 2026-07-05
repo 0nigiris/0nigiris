@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" fill="none" role="img" aria-label="0nigiri — open-source systems, embedded experiments, static-first web">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F6F6F4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(120 120) rotate(35) scale(520 360)">
+      <stop offset="0" stop-color="#E8823A" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#E8823A" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#E8823A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rice" x1="72" y1="70" x2="128" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3A3A40"/>
+      <stop offset="1" stop-color="#26262B"/>
+    </linearGradient>
+    <style>
+      .breathe { animation: breathe 8s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { opacity: .95 } 50% { opacity: .55 } }
+      @media (prefers-reduced-motion: reduce) { .breathe { animation: none } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="19.5" fill="none" stroke="#E7E7E3"/>
+  <rect class="breathe" width="1200" height="300" rx="20" fill="url(#glow)"/>
+
+  <line x1="150" y1="212" x2="1136" y2="212" stroke="#EBEBE7"/>
+
+  <clipPath id="rc"><path d="M28 4 C33 4 37 6 40 11 L63 51 C67 58 62 66 54 66 L10 66 C2 66 -3 58 1 51 L24 11 C27 6 31 4 28 4 Z" transform="translate(68 66)"/></clipPath>
+  <g clip-path="url(#rc)">
+    <rect x="60" y="64" width="80" height="72" fill="url(#rice)"/>
+    <rect x="60" y="112" width="80" height="30" fill="#FBFBF9"/>
+  </g>
+  <circle cx="100" cy="98" r="3" fill="#E8823A"/>
+
+  <g>
+    <text x="150" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+          font-size="86" font-weight="700" letter-spacing="-3" fill="#17171A">0nigiri</text>
+  </g>
+
+  <text x="152" y="198"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+        font-size="21" font-weight="450" letter-spacing="0.2" fill="#5C5C63">Open-source systems<tspan fill="#C9C9C4">   ·   </tspan>embedded experiments<tspan fill="#C9C9C4">   ·   </tspan>static-first web</text>
+
+  <g font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="14.5" letter-spacing="0.6">
+    <text x="152" y="252" fill="#84848B">Rust<tspan fill="#C9C9C4">  ·  </tspan>C<tspan fill="#C9C9C4">  ·  </tspan>Python<tspan fill="#C9C9C4">  ·  </tspan>TypeScript</text>
+    <circle cx="1014" cy="247.5" r="3" fill="#E8823A"/>
+    <text x="1136" y="252" text-anchor="end" fill="#84848B">Alicante, ES</text>
+  </g>
+</svg>

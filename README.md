@@ -1,51 +1,80 @@
-<p align="center">
-  <a href="https://sudonit.com">website</a> /
-  <a href="https://github.com/0nigiris/JII">jii</a> /
-  <a href="https://github.com/0nigiris/sudonit-glasses">smart glasses</a>
-</p>
-
-<h1 align="center">Alexander</h1>
+<!-- 0nigiri · profile README — bespoke SVG system, dark-first. Assets live in /assets. -->
 
 <p align="center">
-  <strong>Open-source systems, embedded experiments and static-first web.</strong>
-</p>
-
-<p align="center">
-  <sub>Rust / C / Python / TypeScript / Astro</sub>
-</p>
-
----
-
-I build small, readable software with clear tradeoffs, documented architecture and tests that run before the hardware exists.
-
-Currently:
-
-- Shipping [`JII`](https://github.com/0nigiris/JII), a Rust CLI that finds the right way to install Linux software and explains every decision.
-- Prototyping [`sudonit-glasses`](https://github.com/0nigiris/sudonit-glasses), an open ESP32-S3 smart-glasses platform with firmware, protocol code and a phone-side AI pipeline.
-- Maintaining [`sudonit.com`](https://sudonit.com), a trilingual Astro site built around static delivery, content collections and minimal client JavaScript.
-
-## Selected Work
-
-| Project | Focus | Why it matters |
-| --- | --- | --- |
-| [`JII`](https://github.com/0nigiris/JII) | Rust Linux installer | Ranks DNF, COPR, Flatpak, GitHub Releases, Cargo, npm, pipx and more behind one command. |
-| [`sudonit-glasses`](https://github.com/0nigiris/sudonit-glasses) | Embedded AI hardware | Keeps the wearable small: ESP32-S3 firmware, a tiny transport protocol and phone-brokered inference. |
-| [`sudonit`](https://github.com/0nigiris/sudonit) | Static personal site | Astro, i18n, content collections and custom CSS without a heavy frontend stack. |
-
-## Principles
-
-- Prefer small interfaces over clever abstractions.
-- Make docs part of the system, not an afterthought.
-- Keep the fast path boring: CI, tests and reproducible local setup.
-- Optimize for users understanding what happened.
-
-## GitHub Stats
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=0nigiris&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0nigiris&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="0nigiri — open-source systems, embedded experiments, static-first web" src="./assets/hero-dark.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://sudonit.com">sudonit.com</a>
+  I build small, readable software with clear tradeoffs, documented architecture,<br>
+  and tests that run before the hardware exists — across three languages and three platforms.
+</p>
+
+<p align="center">
+  <sub><b>CURRENTLY</b></sub><br>
+  shipping <a href="https://github.com/0nigiris/JII"><code>JII</code></a>
+  &nbsp;·&nbsp; prototyping <a href="https://github.com/0nigiris/sudonit-glasses"><code>sudonit-glasses</code></a>
+  &nbsp;·&nbsp; maintaining <a href="https://sudonit.com"><code>sudonit.com</code></a>
+</p>
+
+<br>
+
+<div align="center"><sub>◆ &nbsp;&nbsp; S E L E C T E D &nbsp; W O R K</sub></div>
+
+<br>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="https://github.com/0nigiris/JII"><img src="./assets/card-jii.svg" width="100%" alt="JII — universal Linux installer, written in Rust"></a>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="https://github.com/0nigiris/sudonit-glasses"><img src="./assets/card-glasses.svg" width="100%" alt="sudonit-glasses — open ESP32-S3 smart-glasses platform"></a>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="https://github.com/0nigiris/sudonit"><img src="./assets/card-sudonit.svg" width="100%" alt="sudonit — trilingual static-first personal site"></a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<div align="center"><sub>◆ &nbsp;&nbsp; P R I N C I P L E S</sub></div>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>Small interfaces over clever abstractions.</b><br>
+      <sub>Fewer moving parts, fewer ways to be surprised.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>Docs are part of the system.</b><br>
+      <sub>Architecture, ADRs and roadmaps ship with the code.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <b>Keep the fast path boring.</b><br>
+      <sub>CI, tests and a reproducible local setup, by default.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>Optimize for understanding.</b><br>
+      <sub>The user should always know what just happened, and why.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <sub>
+    <a href="https://sudonit.com">sudonit.com</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/0nigiris?tab=repositories">all repositories →</a>
+  </sub>
 </p>
