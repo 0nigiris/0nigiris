@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="0nigiri — open-source systems, embedded experiments, static-first web" src="./assets/hero-dark.svg" width="100%">
+    <img alt="0nigiri — voice agents, open-source systems, embedded experiments" src="./assets/hero-dark.svg" width="100%">
   </picture>
 </p>
 
@@ -15,7 +15,8 @@
 
 <p align="center">
   <sub><b>CURRENTLY</b></sub><br>
-  shipping <a href="https://github.com/0nigiris/JII"><code>JII</code></a>
+  building <a href="https://github.com/0nigiris/JustDay"><code>JustDay</code></a>
+  &nbsp;·&nbsp; shipping <a href="https://github.com/0nigiris/JII"><code>JII</code></a>
   &nbsp;·&nbsp; prototyping <a href="https://github.com/0nigiris/sudonit-glasses"><code>sudonit-glasses</code></a>
   &nbsp;·&nbsp; maintaining <a href="https://sudonit.com"><code>sudonit.com</code></a>
 </p>
@@ -25,6 +26,10 @@
 <div align="center"><sub>◆ &nbsp;&nbsp; S E L E C T E D &nbsp; W O R K</sub></div>
 
 <br>
+
+<p align="center">
+  <a href="https://github.com/0nigiris/JustDay"><img src="./assets/card-justday.svg" width="100%" alt="JustDay — your own JARVIS for Linux: a voice and keyboard AI agent for KDE Plasma 6"></a>
+</p>
 
 <table align="center" width="100%">
   <tr>
